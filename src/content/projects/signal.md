@@ -21,11 +21,11 @@ cover:
   alt: Signal dashboard with revenue at churn risk and the top requests ranked by revenue
 
 gallery:
-  - video: /videos/signal/dashboard
+  - video: /videos/signal/dashboard-v2
     poster: ./signal/dashboard-poster.png
     alt: Signal dashboard loading, metrics count up and the top requests table and charts fill in
     caption: Dashboard loading, with requests ranked by the revenue behind them.
-  - video: /videos/signal/plan-it
+  - video: /videos/signal/plan-it-v2
     poster: ./signal/plan-it-poster.png
     alt: Opening a request at risk from the dashboard, planning it and finding it on the board
     caption: From a revenue risk to a planned decision, in one flow.
@@ -35,7 +35,7 @@ gallery:
   - image: ./signal/board.png
     alt: Signal board with considering, planned, in progress and shipped columns
     caption: Board with planned, in progress and shipped requests.
-  - video: /videos/signal/notify
+  - video: /videos/signal/notify-v2
     poster: ./signal/notify-poster.png
     alt: Previewing an update as one customer, sending it and seeing the first replies
     caption: Telling the customers who asked, in the thread where they asked.
@@ -43,7 +43,7 @@ gallery:
     poster: ./signal/dark-mode-poster.png
     alt: Switching the Signal dashboard from light to dark theme in the user menu
     caption: Dashboard in light and dark mode.
-  - video: /videos/signal/onboarding
+  - video: /videos/signal/onboarding-v2
     poster: ./signal/onboarding-poster.png
     alt: Naming the workspace, connecting Salesforce and waiting for the first requests
     caption: Onboarding, from workspace setup to the first grouped requests.
