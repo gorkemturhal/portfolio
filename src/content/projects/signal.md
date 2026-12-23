@@ -43,7 +43,7 @@ gallery:
     poster: ./signal/dark-mode-poster.png
     alt: Switching the Signal dashboard from light to dark theme in the user menu
     caption: Dashboard in light and dark mode.
-  - video: /videos/signal/onboarding-v2
+  - video: /videos/signal/onboarding-v3
     poster: ./signal/onboarding-poster.png
     alt: Naming the workspace, connecting Salesforce and waiting for the first requests
     caption: Onboarding, from workspace setup to the first grouped requests.
